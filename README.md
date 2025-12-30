@@ -32,14 +32,6 @@ Architecture-wise, this is a single-page, static application with no build tool 
 
 ## Architecture / Project Structure
 
-```
-.
-├── favicon.ico
-├── index.html
-├── main.js
-└── style.css
-```
-
 - `index.html`: Static markup for the calculator UI and display.
 - `main.js`: Input handling, validation, evaluation, and keyboard mapping.
 - `style.css`: Theme, layout, animations, and responsive rules.
